@@ -1,0 +1,29 @@
+@import "./variables.css";
+
+/*
+ * Breakpoint Mixin
+ *
+ * Usage:
+ *   .element {
+ *     width: 100%;
+ *     @mixin bp $bp-phone {
+ *       width: 50%;
+ *     }
+ *   }
+ *
+ * Available breakpoints (defined in variables.css):
+ *   - $bp-phone: 680px
+ *   - $bp-phone-se: 320px
+ */
+
+ @define-mixin bp-up $breakpoint {
+  @media (min-width: $breakpoint) {
+    @mixin-content;
+  }
+}
+
+@define-mixin bp-down $breakpoint {
+  @media (max-width: $breakpoint) {
+    @mixin-content;
+  }
+}

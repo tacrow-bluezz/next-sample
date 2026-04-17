@@ -1,0 +1,10 @@
+@import "@/styles/mixins.css";
+
+.c-contact-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem 1.6rem;
+  width: var(--width-container);
+  margin: 0 auto;
+}

@@ -1,0 +1,13 @@
+.footer {
+  position: relative;
+  min-height: 16rem;
+  padding: 2rem 2.4rem;
+  background-color: var(--color-gray);
+}
+.content {
+  width: 100%;
+  min-height: 12rem;
+}
+.copyright {
+  text-align: center;
+}

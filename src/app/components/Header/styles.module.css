@@ -1,0 +1,75 @@
+@import "@/styles/mixins.css";
+
+.c-header-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 8rem;
+  height: 3.55rem;
+  background-color: var(--color-key);
+  border-radius: .3rem;
+  color: var(--color-white);
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.c-header {
+  position: relative;
+}
+.c-header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 6.4rem;
+  padding: 0 2.4rem;
+  background-color: var(--color-white);
+  @mixin bp-down $phone {
+    padding: 0 2rem;
+  }
+}
+.c-button-group {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+.c-header-nav,
+.c-header-nav--sp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f6f6f6;
+}
+.c-header-nav__item,
+.c-header-nav__item--sp {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.c-header-nav__item {
+  width: calc(100% / 7);
+}
+.c-header-nav__item--sp {
+  width: 25%;
+}
+.c-header-nav__item > a,
+.c-header-nav__item--sp > a,
+.c-header-nav__item--sp .c-menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0;
+  color: var(--color-body);
+  font-weight: 600;
+}
+.c-header-nav__item > a {
+  height: 3.6rem;
+}
+.c-header-nav__item--sp > a,
+.c-header-nav__item--sp .c-menu-btn {
+  height: 4.8rem
+}

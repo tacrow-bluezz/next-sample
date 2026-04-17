@@ -1,0 +1,6 @@
+/*
+ * Breakpoints
+ * Note: メディアクエリはブラウザデフォルト(16px)基準のため、pxを使用
+ */
+$phone: 780px;
+$phone-se: 320px;

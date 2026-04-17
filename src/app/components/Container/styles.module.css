@@ -1,0 +1,19 @@
+@import "@/styles/mixins.css";
+
+.c-container {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-white);
+  &--lightBeiges {
+    background-color: var(--color-bg);
+  }
+  &__wrap {
+    width: 96rem;
+    margin: 0 auto;
+    padding: 8rem 0 10rem;
+    @mixin bp-down $phone {
+      width: 100%;
+      padding: 4rem 2rem 5rem;
+    }
+  }
+}

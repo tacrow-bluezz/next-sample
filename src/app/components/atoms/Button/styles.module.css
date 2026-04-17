@@ -1,0 +1,18 @@
+@import "@/styles/mixins.css";
+
+.c-button {
+  min-width: 16rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.3rem;
+  color: var(--color-white);
+  text-align: center;
+  @mixin bp-down $phone {
+    min-width: 1.2rem;
+  }
+}
+.c-button--urgency {
+  background-color: var(--color-urgency);
+}
+.c-button--contact {
+  background-color: var(--color-contact);
+}

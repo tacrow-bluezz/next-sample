@@ -1,0 +1,13 @@
+@import "@/styles/mixins.css";
+
+.kv-default {
+  width: 100%;
+  height: 45rem;
+  background-color: var(--color-key);
+  &__content {
+    font-size: 2rem;
+  }
+  @mixin bp-down $phone {
+    height: 60rem;
+  }
+}
